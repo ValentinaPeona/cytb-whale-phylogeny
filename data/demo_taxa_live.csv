@@ -1,0 +1,31 @@
+species,common_name,family,group,role,accession
+Balaenoptera musculus,Blue whale,Balaenopteridae,Cetacea,ingroup,NC_001601.1
+Megaptera novaeangliae,Humpback whale,Balaenopteridae,Cetacea,ingroup,NC_006927.1
+Eschrichtius robustus,Gray whale,Eschrichtiidae,Cetacea,ingroup,NC_005270.1
+Physeter catodon,Sperm whale,Physeteridae,Cetacea,ingroup,NC_002503.2
+Platanista minor,Indus river dolphin,Platanistidae,Cetacea,ingroup,NC_005275.1
+Lipotes vexillifer,Baiji,Lipotidae,Cetacea,ingroup,NC_007629.1
+Delphinapterus leucas,Beluga,Monodontidae,Cetacea,ingroup,NC_034236.1
+Phocoena phocoena,Harbour porpoise,Phocoenidae,Cetacea,ingroup,NC_005280.1
+Tursiops truncatus,Bottlenose dolphin,Delphinidae,Cetacea,ingroup,NC_012059.1
+Orcinus orca,Killer whale,Delphinidae,Cetacea,ingroup,NC_064558.1
+Hippopotamus amphibius,Hippopotamus,Hippopotamidae,Hippopotamidae,ingroup,NC_000889.1
+Choeropsis liberiensis,Pygmy hippopotamus,Hippopotamidae,Hippopotamidae,ingroup,NC_020697.1
+Bos taurus,Cattle,Bovidae,Ruminantia,ingroup,NC_006853.1
+Ovis aries,Sheep,Bovidae,Ruminantia,ingroup,NC_001941.1
+Capra hircus,Goat,Bovidae,Ruminantia,ingroup,NC_005044.2
+Cervus elaphus,Red deer,Cervidae,Ruminantia,ingroup,NC_007704.2
+Giraffa camelopardalis,Giraffe,Giraffidae,Ruminantia,ingroup,NC_024820.1
+Antilocapra americana,Pronghorn,Antilocapridae,Ruminantia,ingroup,NC_020679.1
+Moschus moschiferus,Siberian musk deer,Moschidae,Ruminantia,ingroup,NC_013753.1
+Tragulus kanchil,Lesser mouse-deer,Tragulidae,Ruminantia,ingroup,NC_020753.1
+Sus scrofa,Wild boar,Suidae,Suina,ingroup,NC_000845.1
+Phacochoerus africanus,Common warthog,Suidae,Suina,ingroup,NC_008830.1
+Pecari tajacu,Collared peccary,Tayassuidae,Suina,ingroup,NC_012103.1
+Camelus dromedarius,Dromedary,Camelidae,Tylopoda,ingroup,NC_009849.1
+Camelus bactrianus,Bactrian camel,Camelidae,Tylopoda,ingroup,NC_009628.2
+Vicugna pacos,Alpaca,Camelidae,Tylopoda,ingroup,NC_002504.1
+Equus caballus,Horse,Equidae,Perissodactyla,outgroup,NC_091244.1
+Ceratotherium simum,White rhinoceros,Rhinocerotidae,Perissodactyla,outgroup,NC_001808.1
+Canis lupus,Wolf,Canidae,Carnivora,outgroup,NC_008092.1
+Felis catus,Domestic cat,Felidae,Carnivora,outgroup,NC_001700.1

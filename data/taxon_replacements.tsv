@@ -1,0 +1,2 @@
+old_accession	old_species	new_species	new_common_name	new_accession	reason
+NC_002504.1	Vicugna pacos	Vicugna vicugna	Vicuña	NC_013558.1	CYTB in NC_002504.1 is chimeric: nt 645-1137 nearly identical to Hippopotamus amphibius NC_000889.1 (p=0.006) vs p=0.207 to vicuña NC_013558.1; would create an artefactual hippo+camelid clade. Vicuña is the wild ancestor of the alpaca (same Lamini lineage).

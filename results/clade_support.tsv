@@ -1,0 +1,7 @@
+clade	n_taxa	recovered	SH_aLRT	UFBoot	support	sister_group	intruding_taxa
+Cetacea	10	yes	99.9	100	strong	Hippopotamidae	
+Hippopotamidae	2	yes	100	100	strong	Cetacea	
+Whippomorpha (whales + hippos)	12	yes	88.3	81	below thresholds	Ruminantia + Suina	
+Ruminantia	8	yes	99.9	97	strong	Suina	
+Suina (pigs + peccaries)	3	yes	86.4	92	below thresholds	Ruminantia	
+Tylopoda (camelids)	3	yes	100	100	strong	Cetacea + Hippopotamidae + Ruminantia + Suina	

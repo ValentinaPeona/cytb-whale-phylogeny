@@ -1,0 +1,268 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Partition file name: results/iqtree/cytb_codon_partitions.nex
+Input file name: results/cytb_codon_trimmed.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 30 taxa with 3 partitions and 1137 total sites (0% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	30	379	147	125	234	234	pos1
+   2	DNA	30	379	64	44	316	316	pos2
+   3	DNA	30	379	370	350	11	11	pos3
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+F+I+G4:pos1,TN+F+I+G4:pos2,TPM3u+F+I+R3:pos3
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+F+I+G4      -3157.927    6331.855 + 6.95e-310    6332.244 + 1.58e-322    6363.355 + 6.95e-310
+   2  TN+F+I+G4         -1395.951    2807.903 + 6.95e-310    2808.292 + 1.58e-322    2839.403 + 6.95e-310
+   3  TPM3u+F+I+R3      -8160.003   16342.006 + 6.95e-310   16342.726 + 1.58e-322   16385.319 + 6.95e-310
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+I+G4   0.0446  TPM2u{3.57791,28.125}+F{0.29358,0.263764,0.21847,0.224186}+I{0.589089}+G4{1.63898}
+   2  TN+F+I+G4      0.0118  TN{3.21823,12.6157}+F{0.201231,0.248109,0.135268,0.415391}+I{0.612989}+G4{0.323533}
+   3  TPM3u+F+I+R3   2.9436  TPM3u{0.0924417,65.3893}+F{0.420317,0.383993,0.0383465,0.157344}+I{0.00894105}+R3{0.468657,0.100008,0.29768,1.4995,0.224723,2.25504}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -12713.3774 (s.e. 363.8351)
+Unconstrained log-likelihood (without tree): -4367.9288
+Number of free parameters (#branches + #model parameters): 83
+Akaike information criterion (AIC) score: 25592.7548
+Corrected Akaike information criterion (AICc) score: 25605.9970
+Bayesian information criterion (BIC) score: 26010.7551
+
+Marginal log-likelihood of the tree: -13195.9566
+Marginal Akaike information criterion (mAIC) score: 26557.9132
+
+Total tree length (sum of branch lengths): 53.9563
+Sum of internal branch lengths: 18.3842 (34.0723% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Balaenoptera_musculus' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++--Balaenoptera_musculus
+|
+|  +--Megaptera_novaeangliae
++--| (78.8/91)
+|  |       +----------Physeter_catodon
+|  |    +--| (68.9/64)
+|  |    |  |                           +--Hippopotamus_amphibius
+|  |    |  |           +---------------| (100/100)
+|  |    |  |           |               +--Choeropsis_liberiensis
+|  |    |  +-----------| (99.9/100)
+|  |    |              |                        +-----Bos_taurus
+|  |    |              |                     +--| (73.6/53)
+|  |    |              |                     |  +-----------------Tragulus_kanchil
+|  |    |              |                  +--| (0/14)
+|  |    |              |                  |  +-------Giraffa_camelopardalis
+|  |    |              |               +--| (46.7/22)
+|  |    |              |               |  |      +----Ovis_aries
+|  |    |              |               |  |  +---| (100/100)
+|  |    |              |               |  |  |   +--Capra_hircus
+|  |    |              |               |  +--| (84.5/50)
+|  |    |              |               |     +--------Cervus_elaphus
+|  |    |              |            +--| (95.8/63)
+|  |    |              |            |  +-------Moschus_moschiferus
+|  |    |              |     +------| (99.9/97)
+|  |    |              |     |      +-----Antilocapra_americana
+|  |    |              |  +--| (81.5/50)
+|  |    |              |  |  |            +--Sus_scrofa
+|  |    |              |  |  |  +---------| (100/100)
+|  |    |              |  |  |  |         +--Phacochoerus_africanus
+|  |    |              |  |  +--| (86.4/92)
+|  |    |              |  |     +------------Pecari_tajacu
+|  |    |              +--| (88.3/81)
+|  |    |                 |                      +--Camelus_dromedarius
+|  |    |                 |                  +---| (94.1/99)
+|  |    |                 |                  |   +--Camelus_bactrianus
+|  |    |                 |  +---------------| (100/100)
+|  |    |                 |  |               +-----Vicugna_vicugna
+|  |    |                 +--| (77/47)
+|  |    |                    |       +----------Equus_caballus
+|  |    |                    |  +----| (84/91)
+|  |    |                    |  |    +---------------Ceratotherium_simum
+|  |    |                    +--| (91/65)
+|  |    |                       |      +-------------------Canis_lupus
+|  |    |                       +------| (94.8/96)
+|  |    |                              +----------------------Felis_catus
+|  +----| (99.9/100)
+|       |  +---------Platanista_minor
+|       +--| (72.7/78)
+|          |   +------------------Lipotes_vexillifer
+|          +---| (98.1/98)
+|              |  +------Delphinapterus_leucas
+|              +--| (83.5/65)
+|                 |  +-------Phocoena_phocoena
+|                 +--| (20.1/49)
+|                    |  +---Tursiops_truncatus
+|                    +--| (94.9/98)
+|                       +--Orcinus_orca
+|
++--Eschrichtius_robustus
+
+Tree in newick format:
+
+(Balaenoptera_musculus:0.3724083107,(Megaptera_novaeangliae:0.2143763456,((Physeter_catodon:1.6461024743,((Hippopotamus_amphibius:0.4032711918,Choeropsis_liberiensis:0.2172170100)100/100:2.3781021580,(((((((Bos_taurus:0.9960200967,Tragulus_kanchil:2.7028235381)73.6/53:0.4343453332,Giraffa_camelopardalis:1.2240994030)0/14:0.0185248244,((Ovis_aries:0.7557438145,Capra_hircus:0.4728209215)100/100:0.5836124352,Cervus_elaphus:1.3889079280)84.5/50:0.1775963856)46.7/22:0.1794576454,Moschus_moschiferus:1.1719653100)95.8/63:0.4898269470,Antilocapra_americana:0.9473308853)99.9/97:1.1410832110,((Sus_scrofa:0.5379033249,Phacochoerus_africanus:0.5164676095)100/100:1.5829028800,Pecari_tajacu:1.8765101904)86.4/92:0.4335418638)81.5/50:0.3012108661,(((Camelus_dromedarius:0.3991958878,Camelus_bactrianus:0.3413009082)94.1/99:0.6283012223,Vicugna_vicugna:0.9183794850)100/100:2.4073569250,((Equus_caballus:1.7141354543,Ceratotherium_simum:2.3715109023)84/91:0.7360124069,(Canis_lupus:2.8809458611,Felis_catus:3.3409565427)94.8/96:1.1509037260)91/65:0.5271678916)77/47:0.2911408791)88.3/81:0.5413823728)99.9/100:1.8568595440)68.9/64:0.0267070405,(Platanista_minor:1.5126006577,(Lipotes_vexillifer:2.7831994946,(Delphinapterus_leucas:1.0776070360,(Phocoena_phocoena:1.2681962742,(Tursiops_truncatus:0.6404958571,Orcinus_orca:0.5355338684)94.9/98:0.3339539405)20.1/49:0.1592472921)83.5/65:0.2782623959)98.1/98:0.6913573248)72.7/78:0.1329710044)99.9/100:0.7592381130)78.8/91:0.1430964576,Eschrichtius_robustus:0.3441093358);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -12714.380032
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--Balaenoptera_musculus
+|
+|  +--Megaptera_novaeangliae
++--| (91)
+|  |       +----------Physeter_catodon
+|  |    +--| (64)
+|  |    |  |                           +--Hippopotamus_amphibius
+|  |    |  |           +---------------| (100)
+|  |    |  |           |               +--Choeropsis_liberiensis
+|  |    |  +-----------| (100)
+|  |    |              |                      +-----Bos_taurus
+|  |    |              |                   +--| (53)
+|  |    |              |                   |  +-----------------Tragulus_kanchil
+|  |    |              |                +--| (14)
+|  |    |              |                |  +-------Giraffa_camelopardalis
+|  |    |              |            +---| (63)
+|  |    |              |            |   |         +----Ovis_aries
+|  |    |              |            |   |     +---| (100)
+|  |    |              |            |   |     |   +--Capra_hircus
+|  |    |              |            |   |  +--| (50)
+|  |    |              |            |   |  |  +--------Cervus_elaphus
+|  |    |              |            |   +--| (34)
+|  |    |              |            |      +-------Moschus_moschiferus
+|  |    |              |     +------| (97)
+|  |    |              |     |      +-----Antilocapra_americana
+|  |    |              |  +--| (50)
+|  |    |              |  |  |            +--Sus_scrofa
+|  |    |              |  |  |  +---------| (100)
+|  |    |              |  |  |  |         +--Phacochoerus_africanus
+|  |    |              |  |  +--| (92)
+|  |    |              |  |     +------------Pecari_tajacu
+|  |    |              +--| (81)
+|  |    |                 |                      +--Camelus_dromedarius
+|  |    |                 |                  +---| (99)
+|  |    |                 |                  |   +--Camelus_bactrianus
+|  |    |                 |  +---------------| (100)
+|  |    |                 |  |               +-----Vicugna_vicugna
+|  |    |                 +--| (47)
+|  |    |                    |       +----------Equus_caballus
+|  |    |                    |  +----| (91)
+|  |    |                    |  |    +---------------Ceratotherium_simum
+|  |    |                    +--| (65)
+|  |    |                       |       +-------------------Canis_lupus
+|  |    |                       +-------| (96)
+|  |    |                               +----------------------Felis_catus
+|  +----| (100)
+|       |  +---------Platanista_minor
+|       +--| (78)
+|          |   +------------------Lipotes_vexillifer
+|          +---| (98)
+|              |  +------Delphinapterus_leucas
+|              +--| (65)
+|                 |  +-------Phocoena_phocoena
+|                 +--| (49)
+|                    |  +---Tursiops_truncatus
+|                    +--| (98)
+|                       +--Orcinus_orca
+|
++--Eschrichtius_robustus
+
+
+Consensus tree in newick format: 
+
+(Balaenoptera_musculus:0.3725978894,(Megaptera_novaeangliae:0.2146653334,((Physeter_catodon:1.6483763913,((Hippopotamus_amphibius:0.4024151198,Choeropsis_liberiensis:0.2186966796)100:2.3681111300,((((((Bos_taurus:0.9992982891,Tragulus_kanchil:2.6953425234)53:0.4118851919,Giraffa_camelopardalis:1.2216373669)14:0.0000027334,(((Ovis_aries:0.7789082610,Capra_hircus:0.4513789823)100:0.5883805887,Cervus_elaphus:1.3643049489)50:0.1389285861,Moschus_moschiferus:1.2591815245)34:0.1199447208)63:0.5977341212,Antilocapra_americana:0.9777992003)97:1.1266802094,((Sus_scrofa:0.5411737825,Phacochoerus_africanus:0.5149188402)100:1.5746350512,Pecari_tajacu:1.8903303699)92:0.4393353956)50:0.2994843823,(((Camelus_dromedarius:0.3996364783,Camelus_bactrianus:0.3415900611)99:0.6336856571,Vicugna_vicugna:0.9152877834)100:2.4026338323,((Equus_caballus:1.7165120425,Ceratotherium_simum:2.3711616978)91:0.7338823007,(Canis_lupus:2.9058788969,Felis_catus:3.3239126825)96:1.1524310044)65:0.5390295073)47:0.2900036972)81:0.5461401893)100:1.8640441601)64:0.0263849829,(Platanista_minor:1.5125804190,(Lipotes_vexillifer:2.7853314361,(Delphinapterus_leucas:1.0783999314,(Phocoena_phocoena:1.2691334706,(Tursiops_truncatus:0.6408430326,Orcinus_orca:0.5357075303)98:0.3341200713)49:0.1591983700)65:0.2786367221)98:0.6930854538)78:0.1333601077)100:0.7580439720)91:0.1431714728,Eschrichtius_robustus:0.3442726810);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/iqtree/cytb.treefile -p results/iqtree/cytb.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/cytb_codon_trimmed.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/cytb_codon_trimmed.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec  9 09:32:43 2026
+Total CPU time used: 48.807185 seconds (0h:0m:48s)
+Total wall-clock time used: 49.2810719 seconds (0h:0m:49s)
+

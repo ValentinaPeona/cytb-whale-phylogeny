@@ -1,0 +1,10 @@
+#nexus
+begin sets;
+  charset pos1 = 1-1137\3;
+  charset pos2 = 2-1137\3;
+  charset pos3 = 3-1137\3;
+  charpartition mymodels =
+    TPM2u+F+I+G4: pos1,
+    TN+F+I+G4: pos2,
+    TPM3u+F+I+R3: pos3;
+end;

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite it as below and also cite the software it uses (see README)."
+title: "cytb-whale-phylogeny: a reproducible single-gene (CYTB) phylogeny of whales and other even-toed ungulates"
+type: software
+authors:
+  - family-names: Peona
+    given-names: Valentina
+    affiliation: Uppsala University
+repository-code: "https://github.com/ValentinaPeona/cytb-whale-phylogeny"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-09
+keywords:
+  - phylogenetics
+  - cytochrome b
+  - Cetartiodactyla
+  - Whippomorpha
+  - IQ-TREE

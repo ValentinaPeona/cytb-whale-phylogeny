@@ -1,0 +1,272 @@
+IQ-TREE version 3.1.4 for MacOS Intel 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    [redacted] (AVX512, FMA3, 16 GB RAM)
+Command: iqtree3 -s results/cytb_codon_trimmed.fasta -p results/iqtree/cytb_codon_partitions.nex -m MFP+MERGE -B 1000 -alrt 1000 --seed 12345 -T 1 --prefix results/iqtree/cytb --redo --quiet
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Dec  9 09:31:54 2026
+Kernel:  AVX+FMA - 1 threads (8 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 8 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading partition model file results/iqtree/cytb_codon_partitions.nex ...
+Partition file is in NEXUS format...
+Reading alignment file results/cytb_codon_trimmed.fasta ... Fasta format detected
+Reading fasta file: done in 0.000859022 secs using 90.92% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.002321 secs using 72.81% CPU
+Alignment has 30 sequences with 1137 columns, 572 distinct patterns
+519 parsimony-informative, 57 singleton sites, 561 constant sites
+                        Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 5.00679e-05 secs using 95.87% CPU
+   1  Balaenoptera_musculus     0.00%    passed     84.81%
+   2  Megaptera_novaeangliae    0.00%    passed     63.29%
+   3  Eschrichtius_robustus     0.00%    passed     45.84%
+   4  Physeter_catodon          0.00%    passed     25.26%
+   5  Platanista_minor          0.00%    passed     51.33%
+   6  Lipotes_vexillifer        0.00%    passed     44.09%
+   7  Delphinapterus_leucas     0.00%    passed     65.81%
+   8  Phocoena_phocoena         0.00%    passed     97.33%
+   9  Tursiops_truncatus        0.00%    passed     90.03%
+  10  Orcinus_orca              0.00%    passed     95.59%
+  11  Hippopotamus_amphibius    0.00%    passed     15.64%
+  12  Choeropsis_liberiensis    0.00%    passed     31.10%
+  13  Bos_taurus                0.00%    passed     82.22%
+  14  Ovis_aries                0.00%    passed     79.10%
+  15  Capra_hircus              0.00%    passed     67.90%
+  16  Cervus_elaphus            0.00%    passed     15.51%
+  17  Giraffa_camelopardalis    0.00%    passed     90.34%
+  18  Antilocapra_americana     0.00%    passed     36.09%
+  19  Moschus_moschiferus       0.00%    failed      1.69%
+  20  Tragulus_kanchil          0.00%    passed     99.88%
+  21  Sus_scrofa                0.00%    passed     87.16%
+  22  Phacochoerus_africanus    0.00%    passed     55.96%
+  23  Pecari_tajacu             0.00%    passed     66.33%
+  24  Camelus_dromedarius       0.00%    passed      9.68%
+  25  Camelus_bactrianus        0.00%    passed      9.23%
+  26  Vicugna_vicugna           0.00%    passed     20.44%
+  27  Equus_caballus            0.00%    passed     18.42%
+  28  Ceratotherium_simum       0.00%    passed     36.60%
+  29  Canis_lupus               0.00%    passed     15.03%
+  30  Felis_catus               0.00%    passed     82.17%
+****  TOTAL                     0.00%  1 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: No CharPartition defined, use all CharSets
+Loading 3 partitions...
+Subset	Type	Seqs	Sites	Infor	Invar	Model	Name
+1		30	379	125	234	MFP+MERGE	pos1
+2		30	379	44	316	MFP+MERGE	pos2
+3		30	379	350	11	MFP+MERGE	pos3
+Degree of missing data: 0.000
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.004 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Initial log-likelihood: -15165.849
+Current log-likelihood at step 1: -13372.635
+Current log-likelihood at step 2: -12840.363
+Current log-likelihood at step 3: -12807.003
+Current log-likelihood at step 4: -12795.120
+Current log-likelihood at step 5: -12786.056
+Current log-likelihood at step 6: -12778.997
+Current log-likelihood at step 7: -12774.056
+Parameters optimization took 6 rounds (0.466 sec)
+
+
+WARNING: Estimated model parameters are at boundary that can cause numerical instability!
+
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+Initial log-likelihood: -12742.024
+Current log-likelihood at step 1: -12737.806
+Current log-likelihood at step 2: -12734.982
+Current log-likelihood at step 3: -12732.699
+Current log-likelihood at step 4: -12730.752
+Current log-likelihood at step 5: -12729.125
+Current log-likelihood at step 6: -12727.760
+Current log-likelihood at step 7: -12726.540
+Current log-likelihood at step 8: -12725.521
+Current log-likelihood at step 9: -12724.670
+Partition-specific rates:  0.112 0.029 2.860
+Parameters optimization took 8 rounds (0.408 sec)
+
+Time for fast ML tree search: 0.980 seconds
+
+NOTE: ModelFinder requires 5 MB RAM!
+
+PartitionFinder's parameters:
+Fast Relaxed Algorithm
+Percentage: 10.000
+Maximum pairs: 30
+
+Selecting individual models for 3 charsets using BIC...
+ModelFinder will allocate partition-specific threads based on partition sizes
+Full partition model BIC score: 26066.598 (LnL: -12720.191  df:89)
+Merging models to increase model fit (about 4 total partition schemes)...
+ModelFinder will allocate partition-specific threads based on partition sizes
+Best partition model BIC score: 26011.764 (LnL: -12713.882  df:83)
+Partition information was printed to results/iqtree/cytb.best_scheme.nex
+Partition information in Raxml format was printed to results/iqtree/cytb.best_scheme
+
+All model information printed to results/iqtree/cytb.model.gz
+CPU time for ModelFinder: 26.620 seconds (0h:0m:26s)
+Wall-clock time for ModelFinder: 26.937 seconds (0h:0m:26s)
+Generating 1000 samples for ultrafast bootstrap (seed: 12345)...
+
+NOTE: 4 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -12763.919
+Current log-likelihood at step 1: -12719.377
+Current log-likelihood at step 2: -12719.279
+Partition-specific rates:  0.054 0.013 2.933
+Parameters optimization took 1 rounds (0.073 sec)
+
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.000153065 secs using 86.89% CPU
+Computing ML distances took 0.000202 sec (of wall-clock time) 0.000157 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 6.19888e-05 secs using 72.59% CPU
+Constructing RapidNJ tree: done in 0.000133038 secs using 89.45% CPU
+Computing RapidNJ tree took 0.000250 sec (of wall-clock time) 0.000179 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -13840.390
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.397 second
+Computing log-likelihood of 98 initial trees ... 0.611 seconds
+Current best score: -12719.279
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -12719.279
+Current log-likelihood at step 1: -12719.202
+Parameters optimization took 0 rounds (0.025 sec)
+
+BETTER TREE FOUND at iteration 1: -12719.202
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -12717.602
+Current log-likelihood at step 1: -12717.497
+Current log-likelihood at step 2: -12717.428
+Parameters optimization took 1 rounds (0.054 sec)
+
+BETTER TREE FOUND at iteration 7: -12717.428
+Iteration 10 / LogL: -12717.973 / Time: 0h:0m:29s
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -12716.367
+Current log-likelihood at step 1: -12716.128
+Current log-likelihood at step 2: -12716.044
+Parameters optimization took 1 rounds (0.061 sec)
+
+BETTER TREE FOUND at iteration 13: -12716.044
+Iteration 20 / LogL: -12719.061 / Time: 0h:0m:30s
+Finish initializing candidate tree set (7)
+Current best tree score: -12716.044 / CPU time: 3.588
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -12717.499 / Time: 0h:0m:31s (0h:0m:13s left)
+Iteration 40 / LogL: -12716.050 / Time: 0h:0m:32s (0h:0m:11s left)
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -12714.837
+Current log-likelihood at step 1: -12714.428
+Current log-likelihood at step 2: -12714.338
+Parameters optimization took 1 rounds (0.054 sec)
+
+BETTER TREE FOUND at iteration 43: -12714.338
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -12714.265
+Current log-likelihood at step 1: -12714.040
+Current log-likelihood at step 2: -12713.997
+Parameters optimization took 1 rounds (0.054 sec)
+
+BETTER TREE FOUND at iteration 45: -12713.997
+Iteration 50 / LogL: -12715.923 / Time: 0h:0m:34s (0h:0m:14s left)
+Log-likelihood cutoff on original alignment: -12748.030
+Iteration 60 / LogL: -12715.945 / Time: 0h:0m:35s (0h:0m:11s left)
+Iteration 70 / LogL: -12714.003 / Time: 0h:0m:36s (0h:0m:10s left)
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -12713.710
+Current log-likelihood at step 1: -12713.641
+Parameters optimization took 0 rounds (0.026 sec)
+
+BETTER TREE FOUND at iteration 72: -12713.641
+Iteration 80 / LogL: -12715.065 / Time: 0h:0m:37s (0h:0m:12s left)
+Iteration 90 / LogL: -12713.996 / Time: 0h:0m:38s (0h:0m:10s left)
+Iteration 100 / LogL: -12714.402 / Time: 0h:0m:39s (0h:0m:9s left)
+Log-likelihood cutoff on original alignment: -12748.030
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.992
+Iteration 110 / LogL: -12714.273 / Time: 0h:0m:41s (0h:0m:11s left)
+Iteration 120 / LogL: -12717.483 / Time: 0h:0m:42s (0h:0m:10s left)
+Iteration 130 / LogL: -12715.849 / Time: 0h:0m:43s (0h:0m:8s left)
+Iteration 140 / LogL: -12713.650 / Time: 0h:0m:44s (0h:0m:7s left)
+Iteration 150 / LogL: -12713.645 / Time: 0h:0m:45s (0h:0m:6s left)
+Log-likelihood cutoff on original alignment: -12748.030
+Iteration 160 / LogL: -12713.987 / Time: 0h:0m:46s (0h:0m:4s left)
+Iteration 170 / LogL: -12715.660 / Time: 0h:0m:47s (0h:0m:3s left)
+TREE SEARCH COMPLETED AFTER 173 ITERATIONS / Time: 0h:0m:48s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+Initial log-likelihood: -12713.641
+Current log-likelihood at step 1: -12713.613
+Current log-likelihood at step 2: -12713.589
+Current log-likelihood at step 3: -12713.568
+Current log-likelihood at step 4: -12713.548
+Current log-likelihood at step 5: -12713.530
+Current log-likelihood at step 6: -12713.513
+Current log-likelihood at step 7: -12713.497
+Current log-likelihood at step 8: -12713.483
+Current log-likelihood at step 9: -12713.469
+Current log-likelihood at step 10: -12713.456
+Current log-likelihood at step 11: -12713.443
+Current log-likelihood at step 12: -12713.431
+Current log-likelihood at step 13: -12713.420
+Current log-likelihood at step 14: -12713.409
+Current log-likelihood at step 15: -12713.398
+Current log-likelihood at step 16: -12713.387
+Current log-likelihood at step 17: -12713.377
+Partition-specific rates:  0.045 0.012 2.944
+Parameters optimization took 16 rounds (0.425 sec)
+
+Partition information was printed to results/iqtree/cytb.best_model.nex
+BEST SCORE FOUND : -12713.377
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.536 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file results/iqtree/cytb.splits.nex
+Total tree length: 53.956
+
+Total number of iterations: 173
+CPU time used for tree search: 20.978 sec (0h:0m:20s)
+Wall-clock time used for tree search: 21.117 sec (0h:0m:21s)
+Total CPU time used: 48.807 sec (0h:0m:48s)
+Total wall-clock time used: 49.241 sec (0h:0m:49s)
+
+Computing bootstrap consensus tree...
+Reading input file results/iqtree/cytb.splits.nex...
+30 taxa and 204 splits.
+Consensus tree written to results/iqtree/cytb.contree
+Reading input trees file results/iqtree/cytb.contree
+Log-likelihood of consensus tree: -12714.380
+
+Analysis results written to: 
+  IQ-TREE report:                results/iqtree/cytb.iqtree
+  Maximum-likelihood tree:       results/iqtree/cytb.treefile
+  Likelihood distances:          results/iqtree/cytb.mldist
+  Best partitioning scheme:      results/iqtree/cytb.best_scheme.nex
+           in RAxML format:      results/iqtree/cytb.best_scheme
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          results/iqtree/cytb.splits.nex
+  Consensus tree:                results/iqtree/cytb.contree
+  Screen log file:               results/iqtree/cytb.log
+
+Date and Time: Wed Dec  9 09:32:43 2026
